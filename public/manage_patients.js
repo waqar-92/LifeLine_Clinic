@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <td>${patient.p_name}</td>
                     <td>${patient.p_email}</td>
                     <td>${patient.p_phone}</td>
-                    <td>${patient.p_dob}</td>
+                    <td>${patient.p_dob.split("T")[0]}</td>
                     <td>${patient.p_gender}</td>
                 </tr>
             `;

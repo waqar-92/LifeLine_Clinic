@@ -432,6 +432,7 @@ app.get('/api/patient/appointments/:id', (req, res) => {
         SELECT 
             a.appointment_id,
             a.appointment_date,
+            a.appointment_time,
             a.status,
             d.d_name
         FROM appointments a

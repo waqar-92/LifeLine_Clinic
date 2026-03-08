@@ -50,6 +50,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <tr>
                     <td>${app.appointment_id}</td>
                     <td>${app.appointment_date.split("T")[0]}</td>
+                    <td>${app.appointment_time}</td>
                     <td>${app.d_name}</td>
                     <td>${app.status}</td>
                     <td>${dropdown}</td>
